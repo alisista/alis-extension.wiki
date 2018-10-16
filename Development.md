@@ -13,7 +13,7 @@ git flowではなくGitHub Flowを採用する
 - Issue番号を確認する
     - ex) https://github.com/alisista/alis-extension/issues/2 であればURLの最後にある　#2 がIssue番号
 - Issue番号でmasterブランチから新しくブランチを作成する
-    - ex) `git branch -b feature/2`
+    - ex) `git checkout -b feature/2`
 - 新しく作成したブランチで機能開発　commit する際にIssue番号をつけるようにするといい
     - ex) `git commit -m "変更メッセージ (#2)"`
 - 開発した内容を新しいブランチにpush
