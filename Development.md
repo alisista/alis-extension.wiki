@@ -10,6 +10,10 @@
 - 今後、何か問題が起きるようであれば、開発のルールが変わるかもしれない
 <br>
 
+○ ヘルプ
+- Githubの共同開発の方法がわからない場合 → 「[【Github】共同開発の環境を整える方法](https://alis.to/yuuki/articles/KeOVbYv5gxbX)」
+
+<br>
 ○ 開発の手順
 
 - Issueに開発したい内容を投稿する
