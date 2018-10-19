@@ -22,8 +22,8 @@
 - 対象IssueをIn progressに移動する
 
 - Issue番号を確認する
-    - ex) https://github.com/alisista/alis-extension/issues/2 であればURLの最後にある　#2 がIssue番号
-- Issue番号でmasterブランチから新しくブランチを作成する
+    - ex) https://github.com/alisista/alis-extension/issues/2 であればURLの最後にある　2（#2） がIssue番号
+- Issue番号でmasterブランチから新しくブランチを作成する。この際のブランチ名は「feature/（Issue番号）」
     - ex) `git checkout -b feature/2`
 - 新しく作成したブランチで機能開発　commit する際にIssue番号をつけるようにするといい
     - ex) `git commit -m "変更メッセージ (#2)"`
