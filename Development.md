@@ -1,21 +1,33 @@
 ## Development Flow
 
-*あとで英語にする
+○ メモ
 
-開発初心者が参加することを想定しているので
-git flowではなくGitHub Flowを採用する
+- 開発初心者が参加することを想定しているので、git flowではなくGitHub Flowを採用する
 
 => [git flowとgithub flowとは？その違いは？](https://qiita.com/mint__/items/bfc58589b5b1e0a1856a)
 
-手順
+- 現時点の開発環境で何かトラブルがあったら、ALISハッカー部のDiscordで議論する
+- 今後、問題が起きるようであれば、開発のルールが変わるかもしれない
 
-- Issueに開発したい内容をあげてDiscordで共有する
+
+○ 開発の手順
+
+- Issueに開発したい内容を投稿する
+- ALISハッカー部のDiscord（https://discord.gg/3NfFQy）を確認。その後、「alis_extention」のルームに移動
+- 「ALIS Extension」の開発者の１人以上から、賛成票をもらう（誰もいないときは、メンション「@機能」で誰かを呼び寄せる）
+
+・以下の全ての内容は、賛成票をもらった場合のみ、実行可能
+
+- 自分が開発するのであれば、issueの右サイドにある「assignees」という欄で、自分を「assigne」にする
+- 対象IssueをIn progressに移動する
+
 - Issue番号を確認する
     - ex) https://github.com/alisista/alis-extension/issues/2 であればURLの最後にある　#2 がIssue番号
 - Issue番号でmasterブランチから新しくブランチを作成する
     - ex) `git checkout -b feature/2`
 - 新しく作成したブランチで機能開発　commit する際にIssue番号をつけるようにするといい
     - ex) `git commit -m "変更メッセージ (#2)"`
+
 - 開発した内容を新しいブランチにpush
 - masterブランチにプルリクエストを提出して他の開発者にレビューしてもらう
 - レビュー完了後マージ
