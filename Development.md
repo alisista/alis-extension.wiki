@@ -24,7 +24,8 @@
 ・以下の全ての内容は、賛成票をもらった場合のみ、実行可能
 
 - 自分が開発するのであれば、issueの右サイドにある「assignees」という欄で、自分を「assigne」にする
-- 対象Issueを「In progress」に移動する
+- 「projects」→「alis_extention」→ 対象Issueを「To do」リストに加える
+- 対象Issueを「To do」から「In progress」に移動する
 
 - Issue番号を確認する
     - ex) https://github.com/alisista/alis-extension/issues/2 であればURLの最後にある　2（#2） がIssue番号
