@@ -13,7 +13,7 @@
 ○ 開発の手順
 
 - Issueに開発したい内容を投稿する
-- ALISハッカー部のDiscord（https://discord.gg/3NfFQy）を確認。その後、「alis_extention」のルームに移動
+- ALISハッカー部のDiscord(https://discord.gg/3NfFQy)を確認。その後、「alis_extention」のルームに移動
 - 「ALIS Extension」の開発者の１人以上から、賛成票をもらう（誰もいないときは、メンション「@機能」で誰かを呼び寄せる）
 
 ・以下の全ての内容は、賛成票をもらった場合のみ、実行可能
